@@ -1,81 +1,56 @@
 # **Ai MarkVent Pvt. Ltd.**
 ### *Applied Ideas Aligned*
 
-## 📌 Executive Overview
-
-**Ai MarkVent Pvt. Ltd.** is an AI-enabled business solutions provider and digital operating layer developing India's premier single-window EventTech ecosystem. Operating under the strategic philosophy **"Applied Ideas Aligned,"** the company integrates business strategy, technological innovation, marketing intelligence, and statutory workflow automation into a unified platform.
-
-Incubated at the **Ratan Tata Innovation Hub (RTIH)** in Amaravati / Mangalagiri, Andhra Pradesh, Ai MarkVent bridges on-ground event execution with institutional digital governance—connecting event hosts, verified service providers, internal execution teams, and statutory authorities.
+🌐 **Website:** www.aimarkvent.in     
+📍 **Incubation Hub:** Ratan Tata Innovation Hub (RTIH), Amaravati / Mangalagiri, Andhra Pradesh  
 
 ---
 
-## 🚀 Core Product & Innovation: AiMarkVent Platform
+## 📌 Company Overview
 
-The **AiMarkVent EventTech Ecosystem** digitizes and organizes India's multi-billion MICE (Meetings, Incentives, Conferences, and Exhibitions) and event economy through:
+**Ai MarkVent Pvt. Ltd.** is an Indian business solutions provider and EventTech platform developer. Operating under the corporate motto **"Applied Ideas Aligned,"** the company unifies strategy, branding, project management, and technology solutions into an accountable framework.
 
-- 🏛️ **Single-Window Statutory NOC Routing:** District-wise automated compliance checklists and routing across Police, Fire, Municipal, Traffic, and Excise bodies for digitally signed NOC issuance.
-- 🛍️ **Budget-Based Vendor Marketplace:** Direct discovery, side-by-side quote comparison, and verified onboarding across 50+ event service categories.
-- 📱 **Multi-Tier Application Architecture:**
-  - **Progressive Web Apps (PWA):** Mobile-first interfaces tailored for Event Hosts, Service Vendors, and Field Surveyors.
-  - **Web Dashboards:** High-density command portals for Verification Teams, District Managers, Department Officers, and Master Administrators.
-- 🤖 **Contextual AI Operations Copilot:** Closed-domain RAG (Retrieval-Augmented Generation) assistant providing strictly grounded guidance on compliance rules and operational SOPs.
+Building upon over 25 years of domain leadership in event execution, public campaigns, and corporate MICE (Meetings, Incentives, Conferences, and Exhibitions), Ai MarkVent bridges on-ground operational execution with technology-first digital platforms.
 
 ---
 
-## 🛠️ Technology Architecture & Core Stack
-+-----------------------------------------------------------------------------------+
+## 🎯 Corporate Philosophy & Pillars
 
-| AiMarkVent DIGITAL ARCHITECTURE |
+Ai MarkVent operates across four integrated business capability pillars:
 
-+-----------------------------------------------------------------------------------+
-
-| FRONTEND LAYER | React.js, TypeScript, Tailwind CSS, Material UI, PWA |
-
-| BACKEND SERVICES | Node.js, Express.js / NestJS, RESTful APIs, WebSockets |
-
-| DATABASE & STORAGE | PostgreSQL (Prisma ORM), PostGIS, Redis, Encrypted S3 |
-
-| SECURITY & AUDIT | JWT Auth, RBAC Matrix, TLS 1.3, Immutable Audit Logs |
-
-| INTEGRATIONS | SMS/OTP Gateways, RBI-Compliant Payment Rails, Maps APIs |
-
-+-----------------------------------------------------------------------------------+
+1. **Strategy & Advisory:** Business advisory, strategic event planning, institutional market connect, and regulatory compliance strategy.
+2. **Brand & Marketing:** Integrated brand strategy, Below-The-Line (BTL) activations, promotional campaigns, creative design, and corporate branding.
+3. **Project & Event Management:** End-to-end event execution, corporate MICE (conferences, summits, AGMs), institutional programs, and protocol management.
+4. **AI & EventTech Solutions:** Single-window event technology platform, approval workflow automation, vendor verification systems, and closed-domain AI copilot tools.
 
 ---
 
-## 🏢 Corporate Structure & Operational Pillars
+## 💻 The AiMarkVent EventTech Ecosystem
 
-Ai MarkVent operates across four integrated execution capabilities:
+Developed to streamline India's fragmented event ecosystem, the **AiMarkVent** platform connects organizers, verified vendors, internal execution teams, and government/private regulatory authorities within one coordinated digital framework.
 
-1. **Strategy & Advisory:** Corporate advisory, MICE planning, market entry, and statutory compliance framework design.
-2. **Brand & Integrated Marketing:** BTL activations, corporate branding, promotional campaigns, and digital media outreach.
-3. **Project & Event Management:** End-to-end execution of institutional summits, corporate MICE, public exhibitions, and VIP protocol events.
-4. **AI & EventTech Solutions:** SaaS workflows, digital permission tracking, multi-portal user governance, and closed-domain AI engine integration.
-
----
-
-## 🌐 Geographic Scope & Operational Phasing
-
-- **Phase 1 (Pilot & Validation):** Key districts across Andhra Pradesh (including Kakinada, Visakhapatnam, East Godavari, West Godavari, Krishna, and Konaseema).
-- **Phase 2 (State-Wide Expansion):** Multi-district consolidation across Andhra Pradesh with formal institutional MoUs.
-- **Phase 3 (Pan-India Rollout):** Scaled deployment across multi-state B2B/B2G event marketplaces.
+### Core Capabilities:
+- **Single-Window Event Approvals:** District-wise routing for statutory permissions (Police, Fire, Municipal, Traffic, Excise) with digital NOC generation.
+- **Budget & Vendor Marketplace:** Event planning, verified vendor onboarding, side-by-side proposal comparison, and digital invoicing.
+- **Multi-Role Workspaces:** Dedicated mobile PWAs for field teams, vendors, and hosts, alongside high-density desktop web portals for administrators and department officers.
 
 ---
 
-## 🔒 Governance & Security Compliance
+## 🏢 Executive Leadership
 
-- **Role-Based Access Control (RBAC):** Strict operational segregation across Users, Vendors, Field Staff, Verification Officers, District Nodal Managers, Department Officers, and Admins.
-- **Data Protection & Privacy:** Private storage buckets with time-limited signed URLs for identity documents and statutory NOC clearances.
-- **Financial Auditability:** Two-step confirmation mandates for payouts, escrow reconciliation, and transaction logging.
+- **Dr. Kumar Khanna G** — *Founder & Director*  
+  Leads overall vision, business strategy, institutional partnerships, branding, and EventTech platform direction with 25+ years of domain experience.
+- **G. Rupa Latha** — *Co-Founder & Director*  
+  Oversees administrative operations, human resources, organizational governance, and talent management with 20+ years of administrative leadership.
 
 ---
 
-## 📫 Corporate Contact & Coordinates
+## 📫 Contact & Coordinates
 
-- **Official Website:** [www.aimarkvent.in]([link removed])
-- **Corporate Inquiry:** `info@aimarkvent.com`
-- **Head Office:** Ratan Tata Innovation Hub (RTIH), Mayuri Tech Park, Amaravati / Mangalagiri, Andhra Pradesh, India.
-- **Contact Number:** +91 93933 22449
+- **Official Website:** www.aimarkvent.in
+- **Primary Email:** `info@aimarkvent.com`
+- **Phone:** +91 93933 22449
+- **Registered Office:** Ratan Tata Innovation Hub (RTIH), Mayuri Tech Park, Amaravati / Mangalagiri, Andhra Pradesh, India.
 
 ---
 *© Ai MarkVent Pvt. Ltd. All Rights Reserved.*
