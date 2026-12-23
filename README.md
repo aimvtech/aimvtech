@@ -1,13 +1,6 @@
 # **Ai MarkVent Pvt. Ltd.**
 ### *Applied Ideas Aligned*
 
-[![CIN]([link removed])]([link removed])
-[![DPIIT Recognition]([link removed])]([link removed])
-[![Incubation]([link removed])]([link removed])
-[![Platform]([link removed])]([link removed])
-
----
-
 ## 📌 Executive Overview
 
 **Ai MarkVent Pvt. Ltd.** is an AI-enabled business solutions provider and digital operating layer developing India's premier single-window EventTech ecosystem. Operating under the strategic philosophy **"Applied Ideas Aligned,"** the company integrates business strategy, technological innovation, marketing intelligence, and statutory workflow automation into a unified platform.
